@@ -1,0 +1,3 @@
+Parent Process. PID = 97410
+Child taking too long. Sending SIGTERM...
+Child process terminated and zombie prevented.

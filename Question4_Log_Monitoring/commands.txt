@@ -1,0 +1,17 @@
+echo "INFO Server Started" > sample.log
+
+echo "ERROR Database Connection Failed" >> sample.log
+
+echo "INFO User Login" >> sample.log
+
+echo "ERROR Disk Space Low" >> sample.log
+
+cat sample.log
+
+tail -f sample.log | grep "ERROR" | tee error_report.txt > /dev/null
+
+echo "ERROR Memory Limit Exceeded" >> sample.log
+
+cat error_report.txt
+
+ls

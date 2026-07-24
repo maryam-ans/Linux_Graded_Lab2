@@ -1,0 +1,85 @@
+Command:
+mkdir submissions
+
+Explanation:
+Created a directory to store sample assignment submissions.
+
+------------------------------------------------
+
+Command:
+echo "Assignment by Student A" > student1.txt
+
+Explanation:
+Created the first sample submission file.
+
+------------------------------------------------
+
+Command:
+echo "Assignment by Student B" > student2.txt
+
+Explanation:
+Created another unique submission file.
+
+------------------------------------------------
+
+Command:
+cp student1.txt student3.txt
+
+Explanation:
+Copied the first submission to create a duplicate file.
+
+------------------------------------------------
+
+Command:
+echo "Assignment by Student C" > student4.txt
+
+Explanation:
+Created another unique submission.
+
+------------------------------------------------
+
+Command:
+ls
+
+Explanation:
+Displayed all submission files to verify they were created successfully.
+
+------------------------------------------------
+
+Command:
+chmod +x script.sh
+
+Explanation:
+Made the shell script executable.
+
+------------------------------------------------
+
+Command:
+./script.sh
+
+Explanation:
+Executed the shell script to identify duplicate files, back up unique files, generate a report, and log any errors.
+
+------------------------------------------------
+
+Command:
+cat report.txt
+
+Explanation:
+Displayed the report summarizing processed, duplicate, and backed-up files.
+
+------------------------------------------------
+
+Command:
+cat errors.log
+
+Explanation:
+Displayed any error messages generated during execution.
+
+------------------------------------------------
+
+Command:
+ls backup
+
+Explanation:
+Verified that unique files were successfully copied to the backup directory.

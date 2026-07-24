@@ -1,0 +1,23 @@
+mkdir submissions
+cd submissions
+
+echo "Assignment by Student A" > student1.txt
+echo "Assignment by Student B" > student2.txt
+cp student1.txt student3.txt
+echo "Assignment by Student C" > student4.txt
+
+ls
+
+nano ../script.sh
+
+chmod +x ../script.sh
+
+cd ..
+
+./script.sh
+
+cat report.txt
+
+cat errors.log
+
+ls backup

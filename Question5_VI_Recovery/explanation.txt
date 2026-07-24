@@ -1,0 +1,53 @@
+Command:
+vi config.txt
+
+Explanation:
+This command opens the configuration file in the vi editor for editing.
+
+--------------------------------------------------
+
+Command:
+i
+
+Explanation:
+This switches vi into Insert Mode so text can be entered or modified.
+
+--------------------------------------------------
+
+Command:
+Esc
+
+Explanation:
+This exits Insert Mode and returns to Normal Mode.
+
+--------------------------------------------------
+
+Command:
+:w
+
+Explanation:
+This command saves the changes made to the file.
+
+--------------------------------------------------
+
+Command:
+:q
+
+Explanation:
+This quits the vi editor.
+
+--------------------------------------------------
+
+Command:
+vi -r config.txt
+
+Explanation:
+This command recovers the file using the swap file after an unexpected system crash.
+
+--------------------------------------------------
+
+Command:
+ls -a
+
+Explanation:
+This command displays all files, including hidden swap files such as .config.txt.swp.

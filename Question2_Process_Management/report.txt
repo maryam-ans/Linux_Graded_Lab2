@@ -1,0 +1,9 @@
+Question 2 Report
+
+The program creates a child process using fork(). The parent monitors the child and waits for it using wait(), preventing zombie processes. If the child does not finish within the expected time, the parent sends the SIGTERM signal using kill() to terminate it safely.
+
+Linux Functions Used:
+- fork() creates a child process.
+- wait() waits for the child process to finish and prevents zombie processes.
+- kill() sends the SIGTERM signal to terminate an unresponsive child process.
+- signal handling ensures proper process management and cleanup.

@@ -1,0 +1,45 @@
+Command:
+echo "INFO Server Started" > sample.log
+
+Explanation:
+This command creates a sample log file with an initial log entry.
+
+--------------------------------------------------
+
+Command:
+cat sample.log
+
+Explanation:
+This command displays the current contents of the log file.
+
+--------------------------------------------------
+
+Command:
+tail -f sample.log | grep "ERROR" | tee error_report.txt > /dev/null
+
+Explanation:
+This command continuously monitors the log file, filters only ERROR messages, saves them to error_report.txt, and suppresses unnecessary output.
+
+--------------------------------------------------
+
+Command:
+echo "ERROR Memory Limit Exceeded" >> sample.log
+
+Explanation:
+This command appends a new ERROR message to the log file to test the monitoring pipeline.
+
+--------------------------------------------------
+
+Command:
+cat error_report.txt
+
+Explanation:
+This command displays the collected ERROR messages stored in the report file.
+
+--------------------------------------------------
+
+Command:
+ls
+
+Explanation:
+This command lists the files in the current directory to verify that the log file and report file were created.

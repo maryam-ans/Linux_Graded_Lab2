@@ -1,0 +1,23 @@
+Question 5 Report
+
+Recovery mechanisms available in vi:
+
+1. Swap Files (.swp)
+When a file is opened in vi, a swap file is automatically created. If the system crashes, the swap file can be used to recover unsaved changes with the command:
+vi -r filename
+
+2. Undo History
+Undo allows recently made changes to be reversed during the current editing session using the u command. It is useful for correcting mistakes before saving.
+
+3. Registers
+Registers temporarily store deleted or copied text. They help recover accidentally deleted content during the editing session.
+
+4. Backup Files
+Backup files preserve an earlier version of a file before changes are saved. They provide an additional recovery option if the original file becomes corrupted.
+
+5. Auto Recovery
+When vi detects an existing swap file after a crash, it automatically offers recovery options to restore unsaved work.
+
+Most Reliable Recovery Strategy
+
+The most reliable recovery strategy is to use the swap file together with the vi -r command. Swap files automatically save editing information during a session and allow recovery after unexpected crashes. Saving work frequently with :w and enabling backup files further improves data protection.

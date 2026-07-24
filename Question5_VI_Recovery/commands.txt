@@ -1,0 +1,13 @@
+vi config.txt
+
+i
+
+Esc
+
+:w
+
+:q
+
+vi -r config.txt
+
+ls -a

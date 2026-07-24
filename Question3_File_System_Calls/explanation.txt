@@ -1,0 +1,29 @@
+Command:
+gcc file_processing.c -o file_processing
+
+Explanation:
+This command compiles the C program and creates the executable file_processing.
+
+---------------------------------------------------
+
+Command:
+./file_processing
+
+Explanation:
+The program creates a file, writes employee records, updates one record using lseek(), reads all records, and displays them.
+
+---------------------------------------------------
+
+Command:
+cat employee_records.txt
+
+Explanation:
+This command displays the contents of the employee records file to verify that the update was successful.
+
+---------------------------------------------------
+
+Command:
+ls
+
+Explanation:
+This command lists the files in the current directory and confirms that the executable and employee records file were created.

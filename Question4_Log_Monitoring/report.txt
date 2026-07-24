@@ -1,0 +1,3 @@
+Question 4 Report
+
+The monitoring pipeline uses tail -f to monitor the log file continuously. The grep command filters only ERROR messages. The tee command displays the matching output while saving it to error_report.txt. The output redirection to /dev/null suppresses unnecessary terminal output, making the monitoring process more efficient.

@@ -1,0 +1,15 @@
+Question 3 Report
+
+The program uses Linux system calls to manage employee records.
+
+open() creates and opens the file.
+
+write() stores employee records.
+
+lseek() moves the file pointer to update a specific record without rewriting the whole file.
+
+read() retrieves the records from the beginning of the file.
+
+close() safely closes the file after all operations are complete.
+
+This approach is efficient because only the required record is updated instead of rewriting the complete file.

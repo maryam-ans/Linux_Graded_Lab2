@@ -1,0 +1,37 @@
+Command:
+gcc process_manager.c -o process_manager
+
+Explanation:
+This command compiles the C program and creates an executable named process_manager.
+
+--------------------------------------------------
+
+Command:
+./process_manager
+
+Explanation:
+This command runs the program. The parent process creates a child process using fork(), monitors it, and waits for it to finish.
+
+--------------------------------------------------
+
+Command:
+./process_manager > output.txt
+
+Explanation:
+This command executes the program and redirects its output into output.txt for later review.
+
+--------------------------------------------------
+
+Command:
+cat output.txt
+
+Explanation:
+This command displays the contents of the saved output file.
+
+--------------------------------------------------
+
+Command:
+ls
+
+Explanation:
+This command lists the files in the current directory to verify that the executable and output file were created.

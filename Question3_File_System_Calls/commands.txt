@@ -1,0 +1,7 @@
+gcc file_processing.c -o file_processing
+
+./file_processing
+
+cat employee_records.txt
+
+ls

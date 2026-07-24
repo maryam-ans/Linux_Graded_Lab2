@@ -1,0 +1,20 @@
+Backed up: ./screenshots/Create some sample submission files.png
+Backed up: ./script.sh
+Backed up: ./explanation.txt
+Duplicate: ./report.txt
+Backed up: ./submissions/student4.txt
+Backed up: ./submissions/student3.txt
+Backed up: ./submissions/student2.txt
+Duplicate: ./submissions/student1.txt
+Duplicate: ./commands.txt
+Duplicate: ./errors.log
+Files Processed: 0
+Duplicate Files: 0
+Files Backed Up: 0
+Duplicate: submissions/student4.txt
+Duplicate: submissions/student3.txt
+Duplicate: submissions/student2.txt
+Duplicate: submissions/student1.txt
+Files Processed: 0
+Duplicate Files: 0
+Files Backed Up: 0
